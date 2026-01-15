@@ -11,15 +11,17 @@
   },
   "scripts": {
     "start": "bun run ./dist/index.js",
-    "watch": "bun run --watch src/index.ts",
+    "watch": "bun --watch run src/index.ts",
     "inspect": "bun --inspect=localhost:7000 src/index.ts",
-    "hot": "bun run --hot src/index.ts",
-    "build": "bun run build.ts"
+    "hot": "bun --hot run src/index.ts",
+    "build": "bun run build.ts",
+    "docker": "docker-compose up -d"
   },
   "dependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "cors": "^2.8.5",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "kafkajs": "^2.2.4"
   }
 }
